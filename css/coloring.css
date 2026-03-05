@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* p{
+    color: blue;
+    background-color: green;
+} */
+.second{
+    color: blue;
+    background-color: green;
+    /* margin: 100px; */
+    /* margin: 100px 200px; */
+    /* margin: 100px 200px 20px; */
+    /* margin: 100px 200px 300px 400px; */
+     /* margin-top: 100px;
+     margin-bottom: 200px;
+     margin-left: 300px;
+     margin-right: 400px; */
+     /* padding: 100px; */
+     /* padding: 100px 200px; */
+     /* padding: 100px 200px 30px; */
+     /* padding: 100px 200px 300px 400px; */
+     /* padding-top: 10px;
+     padding-bottom: 20px;
+     padding-right: 30px;
+     padding-left: 40px; */
+
+}
+#thirdone{
+    color: orange;
+}

@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* .truck{
+    display: flex;
+} */
+/* .bigbox{
+    background-color: orange;
+    display: flex;
+    flex-wrap: wrap; */
+    /* gap: 10px; */
+    /* justify-content: start; */
+    /* justify-content: space-evenly; */
+/* }
+.box1{
+    width: 10%;
+    background-color: green;
+    flex-grow: 1;
+}
+.box2{
+    width: 10%;
+    background-color: blue;
+    flex-grow: 2;
+}
+.box3{
+    width: 10%;
+    background-color: red;
+}
+.box4{
+    width: 10%;
+    background-color: brown;
+} */
+.maincard{
+    background-color: orange;
+    display: flex;
+    gap: 10px;
+}
+.card1{
+    width: 30%;
+    background-color: rgb(252, 252, 252);
+    flex-grow: 1;
+}
+.gap{
+    padding: 10px;
+}
+.card2{
+    width: 30%;
+    background-color: rgb(252, 252, 252);   
+    flex-grow: 1;
+}
+.card3{
+    width: 30%;
+    background-color: rgb(252, 252, 252); 
+    flex-grow: 1;  
+}

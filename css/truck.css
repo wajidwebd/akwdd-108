@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* .content{
+    position: relative;
+    top: 10px;
+} */
+ .webdschooltruck{
+    background-color: orange;
+    position: relative;
+ }
+ body{
+    background-color: red;
+ }
+ .iconmove{
+    position: absolute;
+    top: 0px;
+    /* margin-top: 200px; */
+}
+/* .line{
+   border: 1px solid orange;
+}
+.button{
+    position: relative;
+    top: -10px;
+} */

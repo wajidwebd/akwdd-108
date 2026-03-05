@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    background-color: #050505;
+    color: white;
+    font-family: "Inter", sans-serif;
+}
+
+.container{
+    width: 95%;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.contactmain{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+.space1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    /* background-color: orange; */
+    padding-bottom: 10px;
+    border-bottom: 1px solid white;
+}
+.experience1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+.wholeiconmain{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.headermain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+}
+.silence{
+    font-family: "Playfair Display", serif;
+    color: #FFD54F;
+}
+
+
+.yourname{
+    padding: 10px 50px 10px 10px;
+    border: none;
+    outline: none;
+    border: 1px solid #1F1F1F;
+    background-color: #1F1F1F;
+}
+.youremail{
+    padding: 10px 50px 10px 10px;
+    border: none;
+    outline: none;
+    border: 1px solid #1F1F1F;
+    background-color: #1F1F1F;
+}
+.yoursubject{
+    border: none;
+    outline: none;
+    border: 1px solid #1F1F1F;
+    width: 96%;
+    background-color: #1F1F1F;  
+    margin-top: 10px;
+    padding: 10px 10px;
+}
+.textarea{
+    border: none;
+    outline: none;
+    border: 1px solid #1F1F1F;
+    width: 96%;
+    background-color: #1F1F1F;  
+    margin-top: 10px;
+    padding: 10px 10px;
+}
+
+.button{
+    border: none;
+    outline: none;
+    border: 1px solid #FFD54F;
+    width: 100%;
+    margin-top: 10px;
+    padding: 20px 0px;
+    border-radius: 50px;
+}
+
+.phonemain{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 20px 0px;
+}
+.emailmain{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 20px 0px;
+}
+
+.locationmain{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 20px 0px;
+}
+.personmain{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 20px 0px;
+}
+
+.socialmediaicon{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.contactmain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.gallerymain{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
