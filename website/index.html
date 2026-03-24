@@ -211,7 +211,417 @@
     </div>
 </div>
     </footer>
+<script type="text/javascript">
+document.addEventListener("DOMContentLoaded", function () {
 
+  if (!document.querySelector(".SwiperRight, .SwiperLeft, .showcaseSwiperAuto, .showcaseSwiper, .OneSwiper, .Masterclass, .TwoSwiper, .ThreeSwiper, .FourSwiper, .FiveSwiper, ")) return;
+
+  let swiperLoaded = false;
+
+  function loadSwiper() {
+
+    if (swiperLoaded) return;
+    swiperLoaded = true;
+
+    var script = document.createElement("script");
+    script.src = "https://www.webdschool.com/static/assets/js/swiper-bundle.min.js";
+    script.defer = true;
+
+    script.onload = function () {
+
+      if (typeof Swiper !== "undefined") {
+
+        //  showcaseSwiper
+        if (document.querySelector(".showcaseSwiper")) {
+          new Swiper(".showcaseSwiper", {
+            slidesPerView: "auto",
+            spaceBetween: 16,
+            scrollbar: { el: ".swiper-scrollbar", hide: !0 },
+         });
+        }
+
+        //OneSwiper
+        if (document.querySelector(".OneSwiper")) {
+          new Swiper(".OneSwiper", {
+            loop: !0,
+            centeredSlides: !0,
+            autoplay: { delay: 2000, disableOnInteraction: !1 },
+            speed: 800,
+            spaceBetween: 25,
+            pagination: { el: ".swiper-pagination", clickable: !0 },
+            navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                576: { slidesPerView: 1 },
+                768: { slidesPerView: 1 },
+                992: { slidesPerView: 1 },
+                1200: { slidesPerView: 1 },
+            },
+        });
+        }
+
+        //Masterclass
+        if (document.querySelector(".Masterclass")) {
+            new Swiper(".Masterclass", {
+            loop: !1,
+            centeredSlides: !1,
+            autoplay: { delay: 2000, disableOnInteraction: !1 },
+            speed: 900,
+            spaceBetween: 25,
+            pagination: { el: ".Masterclass .swiper-pagination", clickable: !0 },
+            navigation: { nextEl: ".Masterclass .swiper-button-next", prevEl: ".Masterclass .swiper-button-prev" },
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                576: { slidesPerView: 1 },
+                768: { slidesPerView: 2 },
+                992: { slidesPerView: 3 },
+                1200: { slidesPerView: 3 },
+            },
+        });        
+        }
+        //TwoSwiper
+        if (document.querySelector(".TwoSwiper")) {
+            new Swiper(".TwoSwiper", {
+            loop: !0,
+            centeredSlides: !0,
+            autoplay: { delay: 2000, disableOnInteraction: !1 },
+            speed: 800,
+            spaceBetween: 25,
+            pagination: { el: ".swiper-pagination", clickable: !0 },
+            navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                576: { slidesPerView: 1 },
+                768: { slidesPerView: 2 },
+                992: { slidesPerView: 2 },
+                1200: { slidesPerView: 2 },
+            },
+        });
+        
+        }
+        //ThreeSwiper
+        if (document.querySelector(".ThreeSwiper")) {
+            new Swiper(".ThreeSwiper", {
+            loop: !0,
+            centeredSlides: !0,
+            autoplay: { delay: 2000, disableOnInteraction: !1 },
+            speed: 800,
+            spaceBetween: 25,
+            pagination: { el: ".swiper-pagination", clickable: !0 },
+            navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                576: { slidesPerView: 1 },
+                768: { slidesPerView: 2 },
+                992: { slidesPerView: 3 },
+                1200: { slidesPerView: 3 },
+            },
+        });
+        
+        }
+        //FourSwiper
+        if (document.querySelector(".FourSwiper")) {
+            new Swiper(".FourSwiper", {
+            loop: !0,
+            autoplay: { delay: 2000, disableOnInteraction: !1 },
+            speed: 800,
+            spaceBetween: 25,
+            pagination: { el: ".swiper-pagination", clickable: !0 },
+            navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                576: { slidesPerView: 2 },
+                768: { slidesPerView: 3 },
+                992: { slidesPerView: 4 },
+                1200: { slidesPerView: 4 },
+            },
+        });        
+        }
+        //FiveSwiper
+        if (document.querySelector(".FiveSwiper")) {
+            new Swiper(".FiveSwiper", {
+                loop: !0,
+                autoplay: { delay: 2000, disableOnInteraction: !1 },
+                speed: 800,
+                spaceBetween: 25,
+                pagination: { el: ".swiper-pagination", clickable: !0 },
+                navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+                breakpoints: {
+                    0: { slidesPerView: 1 },
+                    576: { slidesPerView: 2 },
+                    768: { slidesPerView: 3 },
+                    992: { slidesPerView: 4 },
+                    1200: { slidesPerView: 5 },
+                },
+            });
+        
+        }
+
+        // Swiper Right
+        if (document.querySelector(".SwiperRight")) {
+          new Swiper(".SwiperRight", {
+            slidesPerView: "auto",
+            spaceBetween: 15,
+            loop: true,
+            speed: 4000,
+            autoplay: {
+              delay: 0,
+              disableOnInteraction: false
+            }
+          });
+        }
+
+        // Swiper Left
+        if (document.querySelector(".SwiperLeft")) {
+          new Swiper(".SwiperLeft", {
+            slidesPerView: "auto",
+            spaceBetween: 15,
+            loop: true,
+            speed: 4000,
+            autoplay: {
+              delay: 0,
+              disableOnInteraction: false,
+              reverseDirection: true
+            }
+          });
+        }
+
+        // Showcase Swiper Auto
+        if (document.querySelector(".showcaseSwiperAuto")) {
+          new Swiper(".showcaseSwiperAuto", {
+            slidesPerView: "auto",
+            spaceBetween: 15,
+            loop: true,
+            speed: 4000,
+            autoplay: {
+              delay: 0,
+              disableOnInteraction: false,
+              reverseDirection: true
+            }
+          });
+        }
+
+      }
+    };
+
+    document.body.appendChild(script);
+    removeListeners();
+  }
+
+  function removeListeners(){
+    window.removeEventListener("scroll", loadSwiper);
+    window.removeEventListener("touchstart", loadSwiper);
+    window.removeEventListener("mousemove", loadSwiper);
+  }
+
+  window.addEventListener("scroll", loadSwiper, { passive: true });
+  window.addEventListener("touchstart", loadSwiper, { passive: true });
+  window.addEventListener("mousemove", loadSwiper);
+
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  if (!document.querySelector(".SwiperRight, .SwiperLeft, .showcaseSwiperAuto, .showcaseSwiper, .OneSwiper, .Masterclass, .TwoSwiper, .ThreeSwiper, .FourSwiper, .FiveSwiper")) return;
+
+  let swiperLoaded = false;
+
+  function loadSwiper() {
+
+    if (swiperLoaded) return;
+    swiperLoaded = true;
+
+    const script = document.createElement("script");
+    script.src = "https://www.webdschool.com/static/assets/js/swiper-bundle.min.js";
+    script.async = true;
+
+    script.onload = function () {
+
+      if (typeof Swiper === "undefined") return;
+
+      // showcaseSwiper
+      if (document.querySelector(".showcaseSwiper")) {
+        new Swiper(".showcaseSwiper", {
+          slidesPerView: "auto",
+          spaceBetween: 16,
+          scrollbar: { el: ".swiper-scrollbar", hide: true }
+        });
+      }
+
+      // OneSwiper
+      if (document.querySelector(".OneSwiper")) {
+        new Swiper(".OneSwiper", {
+          loop: true,
+          centeredSlides: true,
+          autoplay: { delay: 2000, disableOnInteraction: false },
+          speed: 800,
+          spaceBetween: 25,
+          pagination: { el: ".swiper-pagination", clickable: true },
+          navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+          breakpoints: {
+            0: { slidesPerView: 1 },
+            576: { slidesPerView: 1 },
+            768: { slidesPerView: 1 },
+            992: { slidesPerView: 1 },
+            1200: { slidesPerView: 1 }
+          }
+        });
+      }
+
+      // Masterclass
+      if (document.querySelector(".Masterclass")) {
+        new Swiper(".Masterclass", {
+          loop: false,
+          centeredSlides: false,
+          autoplay: { delay: 2000, disableOnInteraction: false },
+          speed: 900,
+          spaceBetween: 25,
+          pagination: { el: ".Masterclass .swiper-pagination", clickable: true },
+          navigation: { nextEl: ".Masterclass .swiper-button-next", prevEl: ".Masterclass .swiper-button-prev" },
+          breakpoints: {
+            0: { slidesPerView: 1 },
+            576: { slidesPerView: 1 },
+            768: { slidesPerView: 2 },
+            992: { slidesPerView: 3 },
+            1200: { slidesPerView: 3 }
+          }
+        });
+      }
+
+      // TwoSwiper
+      if (document.querySelector(".TwoSwiper")) {
+        new Swiper(".TwoSwiper", {
+          loop: true,
+          centeredSlides: true,
+          autoplay: { delay: 2000, disableOnInteraction: false },
+          speed: 800,
+          spaceBetween: 25,
+          pagination: { el: ".swiper-pagination", clickable: true },
+          navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+          breakpoints: {
+            0: { slidesPerView: 1 },
+            576: { slidesPerView: 1 },
+            768: { slidesPerView: 2 },
+            992: { slidesPerView: 2 },
+            1200: { slidesPerView: 2 }
+          }
+        });
+      }
+
+      // ThreeSwiper
+      if (document.querySelector(".ThreeSwiper")) {
+        new Swiper(".ThreeSwiper", {
+          loop: true,
+          centeredSlides: true,
+          autoplay: { delay: 2000, disableOnInteraction: false },
+          speed: 800,
+          spaceBetween: 25,
+          pagination: { el: ".swiper-pagination", clickable: true },
+          navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+          breakpoints: {
+            0: { slidesPerView: 1 },
+            576: { slidesPerView: 1 },
+            768: { slidesPerView: 2 },
+            992: { slidesPerView: 3 },
+            1200: { slidesPerView: 3 }
+          }
+        });
+      }
+
+      // FourSwiper
+      if (document.querySelector(".FourSwiper")) {
+        new Swiper(".FourSwiper", {
+          loop: true,
+          autoplay: { delay: 2000, disableOnInteraction: false },
+          speed: 800,
+          spaceBetween: 25,
+          pagination: { el: ".swiper-pagination", clickable: true },
+          navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+          breakpoints: {
+            0: { slidesPerView: 1 },
+            576: { slidesPerView: 2 },
+            768: { slidesPerView: 3 },
+            992: { slidesPerView: 4 },
+            1200: { slidesPerView: 4 }
+          }
+        });
+      }
+
+      // FiveSwiper
+      if (document.querySelector(".FiveSwiper")) {
+        new Swiper(".FiveSwiper", {
+          loop: true,
+          autoplay: { delay: 2000, disableOnInteraction: false },
+          speed: 800,
+          spaceBetween: 25,
+          pagination: { el: ".swiper-pagination", clickable: true },
+          navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+          breakpoints: {
+            0: { slidesPerView: 1 },
+            576: { slidesPerView: 2 },
+            768: { slidesPerView: 3 },
+            992: { slidesPerView: 4 },
+            1200: { slidesPerView: 5 }
+          }
+        });
+      }
+
+      // Swiper Right
+      if (document.querySelector(".SwiperRight")) {
+        new Swiper(".SwiperRight", {
+          slidesPerView: "auto",
+          spaceBetween: 15,
+          loop: true,
+          speed: 4000,
+          autoplay: { delay: 0, disableOnInteraction: false }
+        });
+      }
+
+      // Swiper Left
+      if (document.querySelector(".SwiperLeft")) {
+        new Swiper(".SwiperLeft", {
+          slidesPerView: "auto",
+          spaceBetween: 15,
+          loop: true,
+          speed: 4000,
+          autoplay: { delay: 0, disableOnInteraction: false, reverseDirection: true }
+        });
+      }
+
+      // Showcase Auto
+      if (document.querySelector(".showcaseSwiperAuto")) {
+        new Swiper(".showcaseSwiperAuto", {
+          slidesPerView: "auto",
+          spaceBetween: 15,
+          loop: true,
+          speed: 4000,
+          autoplay: { delay: 0, disableOnInteraction: false, reverseDirection: true }
+        });
+      }
+
+    };
+
+    document.body.appendChild(script);
+    removeListeners();
+  }
+
+  function removeListeners(){
+    window.removeEventListener("scroll", loadSwiper);
+    window.removeEventListener("touchstart", loadSwiper);
+    window.removeEventListener("mousemove", loadSwiper);
+  }
+
+  window.addEventListener("scroll", loadSwiper, { passive: true });
+  window.addEventListener("touchstart", loadSwiper, { passive: true });
+  window.addEventListener("mousemove", loadSwiper);
+
+  // Load automatically after 2s if no interaction
+  setTimeout(loadSwiper, 2000);
+
+});
+</script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script src="../js/animation.js"></script>
